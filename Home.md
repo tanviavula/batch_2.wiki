@@ -5,7 +5,7 @@
 
 > Make it work, make it right, make it fast.
 
-### Find the questions in side nav menu
+### Find the programming questions in the sidebar menu
 
 [Class Notes](https://github.com/tanviavula/batch_2/tree/master/src/com/nubes/cj) 
 
