@@ -1,7 +1,8 @@
-1. Write a program to accept a string from the user perform the following operations 
- *    Display the length of the string. 
- *    Display the string in uppercase and lowercase and 
- *    Check whether it is a palindrome or not.
+1. Write a program to accept a string from the user perform the following operations:
+   <br>
+     a. Display the length of the string. <br>
+     b. Display the string in uppercase. <br>
+     c. Check whether it is a palindrome or not.<br>
 
 2. Write a program to accept the string from the user and count the number of 
    vowels and consonants in the given string?
@@ -33,12 +34,13 @@
     Input: 
     “rajesh.t@ibm.co.in,mahesh.m@tesco.com,john.t@bankfee.com,pavan.t@ukdocs.uk,
      manoj.pvn@ibm.in” </pre>
- ## Expected Output:
+   Expected Output:
+    <pre>   
     IBM
     TESCCO
     BANKFEE
     UKDOCS
     IBM
+    </pre>
 
 
-***
