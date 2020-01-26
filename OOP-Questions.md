@@ -17,6 +17,7 @@
 3. Write a program to Create Class Product with id, name, and price. 
    Create an object with names laptop and desktop and swap the prices. 
    Example: 
+
       ` Product laptop=new product(100,’sony’,8500)` 
        `Product desktop=new product(100,’sony’,35000)`
-       Display laptop price as 35000 and desktop price as 8500, using pass by object.
+    Display laptop price as 35000 and desktop price as 8500, using pass by object.
